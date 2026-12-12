@@ -50,5 +50,5 @@ For the AI assistant, set OPENAI_API_KEY (+ OPENAI_BASE_URL/OPENAI_MODEL for Bha
 Note: first launch takes ~1 minute while the one-file bundle unpacks. The size is large because Streamlit, pandas, and their data files are all bundled.
 
 EXE file and how to use video available in drive link
-https://drive.google.com/drive/project/1aVW6NMUG923vt8_a0xjeWgOcKwSNrms?usp=sharing
+https://drive.google.com/drive/folders/1d30BMPx8j6VBqdLXGtVy-l4RSAvy-vYM?usp=drive_link
 
