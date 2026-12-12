@@ -8,7 +8,8 @@ the sheet and tells you what changed.
 ## Run
 1. `pip install -r requirements.txt`
 2. Set your key: `export ANTHROPIC_API_KEY=your_key`  (Windows: `set ANTHROPIC_API_KEY=your_key`)
-3. `python app.py` and open http://localhost:5000
+   **(Here I have used api key provided by BharatCode AI)**
+4. `python app.py` and open http://localhost:5000
    Others on the same network can open `http://<your-computer-ip>:5000`.
 
 A sample `students.xlsx` is created on first run. To use your own file, set `STUDENT_FILE=path.xlsx`.
@@ -40,3 +41,14 @@ By default anyone who can open the page can update any field, with no login. To 
 
 ## Files
 records.py (Excel, validation, audit) · agent.py (Claude tool-use loop) · app.py (web chat) · test_agent.py
+
+## EXE file to run stand-alone
+Double-click to run — opens http://localhost:8501 in your browser
+On first run it creates students.db next to the exe and seeds demo data automatically
+Login: admin / admin123 (also faculty/faculty123, cs001/student123)
+For the AI assistant, set OPENAI_API_KEY (+ OPENAI_BASE_URL/OPENAI_MODEL for Bharatcode) before launching, then use AI Assistant → Test connection
+Note: first launch takes ~1 minute while the one-file bundle unpacks. The size is large because Streamlit, pandas, and their data files are all bundled.
+
+EXE file and how to use video available in drive link
+https://drive.google.com/drive/project/1aVW6NMUG923vt8_a0xjeWgOcKwSNrms?usp=sharing
+
